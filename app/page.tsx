@@ -181,6 +181,18 @@ const jobs = [
     location: "Remote",
     url: "https://vercel.com/careers/software-engineer-turbopack-us-5022287004",
   },
+  {
+    title: "Rust Application Developer",
+    company: "Zed Industries",
+    location: "Remote",
+    url: "https://zed.dev/jobs/rust-application-engineer",
+  },
+  {
+    title: "Senior Software Engineer",
+    company: "Funnel",
+    location: "Stockholm",
+    url: "https://jobs.funnel.io/jobs/3792388-senior-software-engineer-data-in-platform",
+  },
 ];
 
 function shuffle<T>(oldArray: T[]) {
