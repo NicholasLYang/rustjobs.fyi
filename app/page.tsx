@@ -1,6 +1,12 @@
 import localFont from "next/font/local";
 
 const jobs = [
+    {
+    title: "Senior Product Engineer (Rust)",
+    company: "Termius",
+    location: "Europe/New Zealand/Remote",
+    url: "https://jobs.lever.co/Termius/16d434ef-38a2-4759-bef5-44cd20afc964",
+  },
   {
     title: "Senior Rust Engineer (Systems)",
     company: "Firezone",
